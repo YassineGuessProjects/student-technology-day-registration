@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>St. Clair College Event Registration</title>
+</head>
+
+<body>
+
+    <h1>St. Clair College Student Technology Day</h1>
+
+        <p>Welcome to Student Technology Day! Please complete the
+    registration form below to sign up for this college event.</p>
+
+    <form>
+
+        <h2>Student Information</h2>
+
+        <!-- Full Name -->
+        <label for="fullname">Full Name:</label>
+        <input type="text" id="fullname" name="fullname"
+        placeholder="Enter your full name" required maxlength="50">
+
+        <br><br>
+
+        <!-- Email -->
+            <label for="email">Email Address:</label>
+        <input type="email" id="email" name="email"
+        placeholder="Enter your email" required>
+
+        <br><br>
+
+        <!-- Age -->
+        <label for="age">Age:</label>
+        <input type="number" id="age" name="age"
+        min="16" max="100" required>
+
+        <br><br>
+
+        <!-- Phone Number -->
+            <label for="phone">Contact Phone Number:</label>
+        <input type="tel" id="phone" name="phone"
+        placeholder="Enter your phone number">
+
+        <br><br>
+
+        <!-- Event Date -->
+        <label for="date">Preferred Event Date:</label>
+            <input type="date" id="date" name="date" required>
+
+        <br><br>
+
+        <!-- Session Selection -->
+        <p>Preferred Session:</p>
+
+         <input type="radio" id="morning" name="session"
+        value="Morning" checked>
+        <label for="morning">Morning</label>
+
+        <input type="radio" id="afternoon" name="session"
+            value="Afternoon">
+        <label for="afternoon">Afternoon</label>
+
+        <br><br>
+
+            <!-- Event Activities -->
+        <p>Choose Your Activities:</p>
+
+        <input type="checkbox" id="coding" name="activities"
+        value="Coding Workshop">
+         <label for="coding">Coding Workshop</label>
+
+        <br>
+
+        <input type="checkbox" id="technology" name="activities"
+        value="Technology Demonstration">
+         <label for="technology">Technology Demonstration</label>
+
+        <br>
+
+            <input type="checkbox" id="networking" name="activities"
+        value="Networking">
+        <label for="networking">Networking</label>
+
+        <br><br>
+
+        <!-- Event Selection -->
+        <label for="event">Choose an Event:</label>
+
+        <select id="event" name="event" required>
+            <option value="">Select an Event</option>
+         <option value="Technology Day">Technology Day</option>
+            <option value="Coding Competition">Coding Competition</option>
+        <option value="IT Career Workshop">IT Career Workshop</option>
+        </select>
+
+        <br><br>
+
+        <!-- Additional Comments -->
+        <label for="comments">Additional Comments:</label>
+
+        <br>
+
+        <textarea id="comments" name="comments"
+        placeholder="Enter any additional comments"
+        rows="4" cols="40" maxlength="200"></textarea>
+
+        <br><br>
+
+        <!-- Submit and Reset Buttons -->
+        <input type="submit" value="Submit Registration">
+
+        <input type="reset" value="Clear Form">
+
+    </form>
+
+</body>
+</html>
